@@ -2,7 +2,7 @@
 
 Outil web de pseudonymisation de textes, conçu pour la formation des personnels de Lyon 1 Université à la maîtrise de l'intelligence artificielle.
 
-Page de l'outil : https://myadmin-ia.github.io/pseudonymiseur/
+Page de l'outil : https://pseudonymiseur.univ-lyon1.fr, hébergée par Lyon 1 Université. L'ancienne adresse https://myadmin-ia.github.io/pseudonymiseur/ renvoie vers elle.
 
 ## Fonctionnement
 
@@ -16,8 +16,8 @@ Page de l'outil : https://myadmin-ia.github.io/pseudonymiseur/
 
 ## Contenu du dépôt
 
-- `pseudonymiseur/index.html` : l'application complète en un seul fichier (HTML, CSS et JavaScript), sans bibliothèque ni ressource externe.
-- `pseudonymiseur/audit.html` : l'audit de l'outil (corrections, essais, limites exemple par exemple), en une page sans script ni ressource externe, à l'adresse de l'outil suivie de « audit.html ».
+- `_source/pseudonymiseur/index.html` : le code de l'application en un seul fichier (HTML, CSS et JavaScript), sans bibliothèque ni ressource externe. C'est ce fichier qui est déposé sur https://pseudonymiseur.univ-lyon1.fr.
+- `pseudonymiseur/index.html` : page de renvoi de l'ancienne adresse vers la nouvelle. Elle permet aussi de télécharger les réglages et les listes gardés dans le navigateur, pour les importer sur la nouvelle adresse.
 
 ## Auteur
 
